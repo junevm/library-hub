@@ -36,7 +36,7 @@ if (isset($_POST['login'])) {
 }
 ?>
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml">
+<html>
 
 <head>
   <meta charset="utf-8" />
@@ -218,7 +218,7 @@ if (isset($_POST['login'])) {
             </form>
 
 
-            <p class="text-center mt-4"><a href="user-forgot-password.php" class="text-blue-600 hover:underline">Forgot Password?</a></p>
+            <!-- <p class="text-center mt-4"><a href="user-forgot-password.php" class="text-blue-600 hover:underline">Forgot Password?</a></p> -->
             <p class="text-center mt-4">Don't have an account? <a href="signup.php" class="text-blue-600 hover:underline">Sign Up</a></p>
           </div>
         </div>
