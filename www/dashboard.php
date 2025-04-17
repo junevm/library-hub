@@ -158,7 +158,7 @@ if (strlen($_SESSION['login']) == 0) {
     <!------MENU SECTION START-->
     <?php include('includes/header.php'); ?>
     <!-- MENU SECTION END-->
-    <div class="content-wrapper mt-10">
+    <div class="content-wrapper mt-10 ">
       <div class="container mx-auto px-4">
         <div class="row py-6">
           <div class="col-md-12 mt-10 text-center">

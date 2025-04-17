@@ -23,6 +23,7 @@
                     </div>
                 </div>
                 <a href="issued-books.php" class="text-white hover:text-blue-200 transition font-semibold block md:inline-block py-2 md:py-0">Issued Books</a>
+                <a href="aboutus.php" class="text-white hover:text-blue-200 transition font-semibold block md:inline-block py-2 md:py-0">About Us</a>
                 <a href="logout.php" class="text-white bg-red-600 px-4 py-2 rounded-full hover:bg-red-700 transition font-semibold block md:inline-block">Logout</a>
             </div>
 
@@ -48,6 +49,7 @@
                 <a href="adminlogin.php" class="text-white hover:text-blue-200 transition font-semibold block md:inline-block py-2 md:py-0">Admin Login</a>
                 <a href="signup.php" class="text-white hover:text-blue-200 transition font-semibold block md:inline-block py-2 md:py-0">User Signup</a>
                 <a href="index.php" class="text-white hover:text-blue-200 transition font-semibold block md:inline-block py-2 md:py-0">User Login</a>
+                <a href="aboutus.php" class="text-white hover:text-blue-200 transition font-semibold block md:inline-block py-2 md:py-0">About Us</a>
             </div>
 
         </div>

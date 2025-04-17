@@ -174,7 +174,7 @@ if (strlen($_SESSION['login']) == 0) {
         <!------MENU SECTION START-->
         <?php include('includes/header.php'); ?>
         <!-- MENU SECTION END-->
-        <div class="content-wrapper flex justify-center items-start mt-12">
+        <div class="content-wrapper mb-10 flex justify-center items-start mt-12">
             <div class="container mx-auto mt-10 px-4 max-w-3xl">
                 <div class="row py-4">
                     <div class="col-md-12">
@@ -250,11 +250,12 @@ if (strlen($_SESSION['login']) == 0) {
                     </div>
                 </div>
             </div>
+
         </div>
         <!-- CONTENT-WRAPPER SECTION END-->
-        <?php include('includes/footer.php'); ?>
 
         <!-- CUSTOM SCRIPTS  -->
+        <?php include('includes/footer.php'); ?>
         <script src="assets/js/custom.js"></script>
     </body>
 
