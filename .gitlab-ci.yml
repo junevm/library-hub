@@ -1,0 +1,10 @@
+stages:
+  - keepalive
+
+keep_app_alive:
+  stage: keepalive
+  image: curlimages/curl:latest
+  script:
+    - curl https://library-hub-3ce5.onrender.com/
+  only:
+    - schedules
